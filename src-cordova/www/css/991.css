@@ -1,0 +1,27 @@
+
+.edit-liebiao-card {
+  width: 400px;
+  max-width: 80vw;
+}
+
+
+.max-dialog-height[data-v-947a3452] {
+  max-height: calc(100vh - 2 * var(--dialogPadding) - 20px)
+}
+.scrollbars-delete-dialog[data-v-947a3452] {
+  height: auto;
+  max-height: calc((100vh - 24px - 24px) * 0.7);
+  max-width: calc(100vw - 24px - 24px - 8px - 8px);
+}
+.options-menu[data-v-947a3452] {
+  width: 120px;
+}
+.liebiao-header[data-v-947a3452] {
+  max-width: 500px;
+}
+.selected-liebieo-leaf[data-v-947a3452] {
+  font-size: 1.12rem;
+}
+
+
+/*# sourceMappingURL=991.css.map*/

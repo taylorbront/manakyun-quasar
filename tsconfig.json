@@ -1,0 +1,24 @@
+{
+  "extends": "@quasar/app-webpack/tsconfig-preset",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "capacitor/*": ["./src-capacitor/node_modules/*"],
+      "cordova/*": ["./src-cordova/node_modules/*"]
+    },
+    "allowJs": true,
+    "checkJs": false,
+  },
+  "exclude": [
+    "./laravel/*",
+    "./jconj/*",
+    "docs",
+    "dist",
+    "*_legacy.ts",
+    "node_modules"
+  ]
+}

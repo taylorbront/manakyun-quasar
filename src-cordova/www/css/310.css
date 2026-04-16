@@ -1,0 +1,64 @@
+
+.mk-dialog-frontdrop {
+  background: rgba(0, 0, 0, 0.4);
+  transition-duration: 300ms;
+  transition-property: background;
+}
+.mk-dialog-frontdrop-close {
+  background: rgba(0, 0, 0, 0);
+  transition-duration: 300ms;
+  transition-property: background;
+}
+
+
+.edit-liebiao-card {
+  width: 400px;
+  max-width: 80vw;
+}
+
+
+.max-dialog-height[data-v-947a3452] {
+  max-height: calc(100vh - 2 * var(--dialogPadding) - 20px)
+}
+.scrollbars-delete-dialog[data-v-947a3452] {
+  height: auto;
+  max-height: calc((100vh - 24px - 24px) * 0.7);
+  max-width: calc(100vw - 24px - 24px - 8px - 8px);
+}
+.options-menu[data-v-947a3452] {
+  width: 120px;
+}
+.liebiao-header[data-v-947a3452] {
+  max-width: 500px;
+}
+.selected-liebieo-leaf[data-v-947a3452] {
+  font-size: 1.12rem;
+}
+
+
+.japanese-text-vocab-head {
+  font-size: 2.1em;
+}
+.japanese-text-vocab-example {
+  font-size: 1.3em;
+}
+
+
+.q-separator--vertical {
+    align-self: inherit;
+}
+
+
+.liebiao-container[data-v-4e423c99] {
+  height: calc(100% - 48px - 48px);
+}
+.split-container[data-v-4e423c99] {
+  height: calc(100% - 40px);
+  overflow-y: hidden;
+}
+.default-vocab-container-height[data-v-4e423c99] {
+  height: 100%;
+}
+
+
+/*# sourceMappingURL=310.css.map*/

@@ -1,0 +1,59 @@
+
+input[data-v-76c4afa3] {
+  text-align: center;
+}
+.vocab-dropdown-list[data-v-76c4afa3] {
+  width: auto;
+  max-width: 600px;
+}
+.gloss-index[data-v-76c4afa3] {
+  color: red;
+}
+.fixed-parent-height[data-v-76c4afa3] {
+  max-height: calc(70vh);
+}
+
+
+.furigana-input-container[data-v-4524eb36] {
+  width: 80px;
+  text-align: center;
+}
+.readingTextContainer .q-field__control[data-v-4524eb36] {
+  padding: 0px 3px;
+}
+.readingText[data-v-4524eb36] {
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+/* scrollbar classes factor the pop-ups height and margins */
+/* .scrollbars-details-open {
+  height: calc(100vh - 24px - 24px - 50px - 3px)
+}
+.scrollbars {
+  height: auto;
+  max-height: calc(100vh - 24px - 24px - 50px - 3px)
+}
+.scrollbars-mobile {
+  height: auto;
+} */
+/* .field-wrapper {
+
+} */
+.max-dialog-height[data-v-4524eb36] {
+  max-height: calc(100vh - 2 * var(--dialogPadding))
+}
+.vocab-dropdown-list[data-v-4524eb36] {
+  width: auto;
+  max-width: 600px;
+}
+
+
+.list-dialog-desktop {
+  max-height: calc(70vh);
+  max-width: 800px;
+  width: 460px;
+}
+
+
+/*# sourceMappingURL=510.css.map*/

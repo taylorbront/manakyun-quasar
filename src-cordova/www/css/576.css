@@ -1,0 +1,214 @@
+body.body--light .gsi-material-button[data-v-34e26399] {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: WHITE;
+  background-image: none;
+  border: 1px solid #747775;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: "Roboto", arial, sans-serif;
+  font-size: 14px;
+  height: 40px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 12px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.218s, border-color 0.218s, box-shadow 0.218s;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+  max-width: 400px;
+  min-width: min-content;
+}
+body.body--light .gsi-material-button .gsi-material-button-icon[data-v-34e26399] {
+  height: 20px;
+  margin-right: 12px;
+  min-width: 20px;
+  width: 20px;
+}
+body.body--light .gsi-material-button .gsi-material-button-content-wrapper[data-v-34e26399] {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+body.body--light .gsi-material-button .gsi-material-button-contents[data-v-34e26399] {
+  flex-grow: 1;
+  font-family: "Roboto", arial, sans-serif;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+}
+body.body--light .gsi-material-button .gsi-material-button-state[data-v-34e26399] {
+  transition: opacity 0.218s;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+body.body--light .gsi-material-button[data-v-34e26399]:disabled {
+  cursor: default;
+  background-color: rgba(255, 255, 255, 0.3803921569);
+  border-color: rgba(31, 31, 31, 0.1215686275);
+}
+body.body--light .gsi-material-button:disabled .gsi-material-button-contents[data-v-34e26399] {
+  opacity: 38%;
+}
+body.body--light .gsi-material-button:disabled .gsi-material-button-icon[data-v-34e26399] {
+  opacity: 38%;
+}
+body.body--light .gsi-material-button:not(:disabled):active .gsi-material-button-state[data-v-34e26399],
+body.body--light .gsi-material-button:not(:disabled):focus .gsi-material-button-state[data-v-34e26399] {
+  background-color: #303030;
+  opacity: 12%;
+}
+body.body--light .gsi-material-button[data-v-34e26399]:not(:disabled):hover {
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+}
+body.body--light .gsi-material-button:not(:disabled):hover .gsi-material-button-state[data-v-34e26399] {
+  background-color: #303030;
+  opacity: 8%;
+}
+body.body--dark .gsi-material-button[data-v-34e26399] {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: #131314;
+  background-image: none;
+  border: 1px solid #747775;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #e3e3e3;
+  cursor: pointer;
+  font-family: "Roboto", arial, sans-serif;
+  font-size: 14px;
+  height: 40px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 12px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.218s, border-color 0.218s, box-shadow 0.218s;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+  max-width: 400px;
+  min-width: min-content;
+  border-color: #8e918f;
+}
+body.body--dark .gsi-material-button .gsi-material-button-icon[data-v-34e26399] {
+  height: 20px;
+  margin-right: 12px;
+  min-width: 20px;
+  width: 20px;
+}
+body.body--dark .gsi-material-button .gsi-material-button-content-wrapper[data-v-34e26399] {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+body.body--dark .gsi-material-button .gsi-material-button-contents[data-v-34e26399] {
+  flex-grow: 1;
+  font-family: "Roboto", arial, sans-serif;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+}
+body.body--dark .gsi-material-button .gsi-material-button-state[data-v-34e26399] {
+  transition: opacity 0.218s;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+body.body--dark .gsi-material-button[data-v-34e26399]:disabled {
+  cursor: default;
+  background-color: rgba(19, 19, 20, 0.3803921569);
+  border-color: rgba(142, 145, 143, 0.1215686275);
+}
+body.body--dark .gsi-material-button:disabled .gsi-material-button-state[data-v-34e26399] {
+  background-color: rgba(227, 227, 227, 0.1215686275);
+}
+body.body--dark .gsi-material-button:disabled .gsi-material-button-contents[data-v-34e26399] {
+  opacity: 38%;
+}
+body.body--dark .gsi-material-button:disabled .gsi-material-button-icon[data-v-34e26399] {
+  opacity: 38%;
+}
+body.body--dark .gsi-material-button:not(:disabled):active .gsi-material-button-state[data-v-34e26399],
+body.body--dark .gsi-material-button:not(:disabled):focus .gsi-material-button-state[data-v-34e26399] {
+  background-color: white;
+  opacity: 12%;
+}
+body.body--dark .gsi-material-button[data-v-34e26399]:not(:disabled):hover {
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+}
+body.body--dark .gsi-material-button:not(:disabled):hover .gsi-material-button-state[data-v-34e26399] {
+  background-color: white;
+  opacity: 8%;
+}
+.signin-carousel[data-v-34e26399] {
+  width: 80%;
+  max-width: 500px;
+}
+svg.check-circle[data-v-34e26399] {
+  color: #17c964;
+}
+
+/* BELOW IS THE ESSENTIAL CODE FOR THE ANIMATION */
+@keyframes checkmark-34e26399 {
+0% {
+    stroke-dashoffset: 50%;
+}
+100% {
+    stroke-dashoffset: 0px;
+}
+}
+@keyframes grow-circle-34e26399 {
+0% {
+    r: 0;
+}
+}
+@keyframes grow-circle-bigger-34e26399 {
+50% {
+    opacity: 0.11;
+}
+100% {
+    r: 100;
+    opacity: 0;
+}
+}
+svg.check-circle polyline[data-v-34e26399] {
+  animation: checkmark-34e26399 0.5s cubic-bezier(0.55, 0.2, 0.71, -0.04) 0.7s backwards;
+}
+svg.check-circle circle.semi-transparent[data-v-34e26399] {
+  animation: grow-circle-34e26399 0.45s cubic-bezier(0.66, 0.23, 0.51, 1.23) backwards,grow-circle-bigger-34e26399 0.9s linear 1.1s forwards;
+}
+svg.check-circle circle.colored[data-v-34e26399] {
+  animation: grow-circle-34e26399 0.5s cubic-bezier(0.66, 0.23, 0.51, 1.23) 0.25s backwards;
+}
+
+/*# sourceMappingURL=576.css.map*/

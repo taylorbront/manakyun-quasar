@@ -1,0 +1,514 @@
+
+.japanese-text-vocab-head {
+  font-size: 2.1em;
+}
+.japanese-text-vocab-example {
+  font-size: 1.3em;
+}
+
+
+.mk-dialog-frontdrop {
+  background: rgba(0, 0, 0, 0.4);
+  transition-duration: 300ms;
+  transition-property: background;
+}
+.mk-dialog-frontdrop-close {
+  background: rgba(0, 0, 0, 0);
+  transition-duration: 300ms;
+  transition-property: background;
+}
+
+/* $primary   : #1976d2; */
+@media (max-width: 500px) {
+.small-down {
+    animation: small-down 300ms;
+    width: calc(100% * 0.94);
+}
+.new-vocab-card-width {
+    width: calc(100% * 0.94);
+}
+.big-up {
+    animation: big-up 150ms;
+    width: 100%;
+}
+.full-size {
+    width: 100%;
+}
+.bounce-enter-active {
+    animation: bounce-in 0.35s;
+}
+.bounce-leave-active {
+    animation: bounce-out 0.15s;
+}
+.disappear-leave-active {
+    display: none;
+}
+.zoom-enter-active {
+    animation: zoom-in 0.2s;
+}
+@keyframes big-up {
+0% {
+      transform: scale(calc(0.05 + 0.94));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down {
+0% {
+      transform: scale(calc(1 / 0.94));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in {
+0% {
+      transform: scale(0.94);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog {
+    width: 300px;
+}
+}
+@media (min-width: 501px) and (max-width: 1200px) {
+.small-down {
+    animation: small-down 300ms;
+    width: calc(100% * 0.9);
+    max-width: 700px;
+}
+.new-vocab-card-width {
+    width: calc(100% * 0.9);
+    max-width: 700px;
+}
+.big-up {
+    animation: big-up 150ms;
+    width: 100%;
+}
+.full-size {
+    width: 100%;
+}
+.bounce-enter-active {
+    animation: bounce-in 0.35s;
+}
+.bounce-leave-active {
+    animation: bounce-out 0.15s;
+}
+.disappear-leave-active {
+    display: none;
+}
+.zoom-enter-active {
+    animation: zoom-in 0.2s;
+}
+@keyframes big-up {
+0% {
+      transform: scale(calc(0.05 + 0.9));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down {
+0% {
+      transform: scale(calc(1 / 0.9));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in {
+0% {
+      transform: scale(0.9);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog {
+    width: 400px;
+}
+}
+@media (min-width: 1201px) {
+.small-down {
+    animation: small-down 300ms;
+    width: calc(100% * 0.8);
+    max-width: 900px;
+}
+.new-vocab-card-width {
+    width: calc(100% * 0.8);
+    max-width: 900px;
+}
+.big-up {
+    animation: big-up 150ms;
+    width: 100%;
+}
+.full-size {
+    width: 100%;
+}
+.bounce-enter-active {
+    animation: bounce-in 0.35s;
+}
+.bounce-leave-active {
+    animation: bounce-out 0.15s;
+}
+.disappear-leave-active {
+    display: none;
+}
+.zoom-enter-active {
+    animation: zoom-in 0.2s;
+}
+@keyframes big-up {
+0% {
+      transform: scale(calc(0.05 + 0.8));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down {
+0% {
+      transform: scale(calc(1 / 0.8));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in {
+0% {
+      transform: scale(0.8);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog {
+    width: 400px;
+}
+}
+.new-vocab-wrapper {
+  width: 90vw;
+  max-width: 900px;
+}
+@media (min-width: 600px) {
+.new-vocab-wrapper {
+    max-width: 600px;
+}
+}
+@media (min-width: 1024px) {
+.new-vocab-wrapper {
+    width: 80vw;
+    max-width: 1100px !important;
+}
+}
+/* $primary   : #1976d2; */
+@media (max-width: 500px) {
+.small-down[data-v-59e3e75c] {
+    animation: small-down-59e3e75c 300ms;
+    width: calc(100% * 0.94);
+}
+.new-vocab-card-width[data-v-59e3e75c] {
+    width: calc(100% * 0.94);
+}
+.big-up[data-v-59e3e75c] {
+    animation: big-up-59e3e75c 150ms;
+    width: 100%;
+}
+.full-size[data-v-59e3e75c] {
+    width: 100%;
+}
+.bounce-enter-active[data-v-59e3e75c] {
+    animation: bounce-in-59e3e75c 0.35s;
+}
+.bounce-leave-active[data-v-59e3e75c] {
+    animation: bounce-out-59e3e75c 0.15s;
+}
+.disappear-leave-active[data-v-59e3e75c] {
+    display: none;
+}
+.zoom-enter-active[data-v-59e3e75c] {
+    animation: zoom-in-59e3e75c 0.2s;
+}
+@keyframes big-up-59e3e75c {
+0% {
+      transform: scale(calc(0.05 + 0.94));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down-59e3e75c {
+0% {
+      transform: scale(calc(1 / 0.94));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in-59e3e75c {
+0% {
+      transform: scale(0.94);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out-59e3e75c {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in-59e3e75c {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog[data-v-59e3e75c] {
+    width: 300px;
+}
+}
+@media (min-width: 501px) and (max-width: 1200px) {
+.small-down[data-v-59e3e75c] {
+    animation: small-down-59e3e75c 300ms;
+    width: calc(100% * 0.9);
+    max-width: 700px;
+}
+.new-vocab-card-width[data-v-59e3e75c] {
+    width: calc(100% * 0.9);
+    max-width: 700px;
+}
+.big-up[data-v-59e3e75c] {
+    animation: big-up-59e3e75c 150ms;
+    width: 100%;
+}
+.full-size[data-v-59e3e75c] {
+    width: 100%;
+}
+.bounce-enter-active[data-v-59e3e75c] {
+    animation: bounce-in-59e3e75c 0.35s;
+}
+.bounce-leave-active[data-v-59e3e75c] {
+    animation: bounce-out-59e3e75c 0.15s;
+}
+.disappear-leave-active[data-v-59e3e75c] {
+    display: none;
+}
+.zoom-enter-active[data-v-59e3e75c] {
+    animation: zoom-in-59e3e75c 0.2s;
+}
+@keyframes big-up-59e3e75c {
+0% {
+      transform: scale(calc(0.05 + 0.9));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down-59e3e75c {
+0% {
+      transform: scale(calc(1 / 0.9));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in-59e3e75c {
+0% {
+      transform: scale(0.9);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out-59e3e75c {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in-59e3e75c {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog[data-v-59e3e75c] {
+    width: 400px;
+}
+}
+@media (min-width: 1201px) {
+.small-down[data-v-59e3e75c] {
+    animation: small-down-59e3e75c 300ms;
+    width: calc(100% * 0.8);
+    max-width: 900px;
+}
+.new-vocab-card-width[data-v-59e3e75c] {
+    width: calc(100% * 0.8);
+    max-width: 900px;
+}
+.big-up[data-v-59e3e75c] {
+    animation: big-up-59e3e75c 150ms;
+    width: 100%;
+}
+.full-size[data-v-59e3e75c] {
+    width: 100%;
+}
+.bounce-enter-active[data-v-59e3e75c] {
+    animation: bounce-in-59e3e75c 0.35s;
+}
+.bounce-leave-active[data-v-59e3e75c] {
+    animation: bounce-out-59e3e75c 0.15s;
+}
+.disappear-leave-active[data-v-59e3e75c] {
+    display: none;
+}
+.zoom-enter-active[data-v-59e3e75c] {
+    animation: zoom-in-59e3e75c 0.2s;
+}
+@keyframes big-up-59e3e75c {
+0% {
+      transform: scale(calc(0.05 + 0.8));
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes small-down-59e3e75c {
+0% {
+      transform: scale(calc(1 / 0.8));
+}
+50% {
+      transform: scale(0.9);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-in-59e3e75c {
+0% {
+      transform: scale(0.8);
+}
+50% {
+      transform: scale(1.1);
+}
+100% {
+      transform: scale(1);
+}
+}
+@keyframes bounce-out-59e3e75c {
+0% {
+      transform: scale(1);
+}
+100% {
+      transform: scale(0.5);
+}
+}
+@keyframes zoom-in-59e3e75c {
+0% {
+      transform: scale(0.7);
+}
+100% {
+      transform: scale(1);
+}
+}
+.mk-help-dialog[data-v-59e3e75c] {
+    width: 400px;
+}
+}
+@media (min-width: 1920px) {
+.skyscraper-container[data-v-59e3e75c] {
+    width: 350px;
+}
+}
+
+/*# sourceMappingURL=900.css.map*/
