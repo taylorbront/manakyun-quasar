@@ -1,0 +1,33 @@
+<entry>
+<ent_seq>1820030</ent_seq>
+<k_ele>
+<keb>キノコ狩り</keb>
+</k_ele>
+<k_ele>
+<keb>きのこ狩り</keb>
+</k_ele>
+<k_ele>
+<keb>茸狩り</keb>
+</k_ele>
+<k_ele>
+<keb>茸狩</keb>
+<ke_inf>&sK;</ke_inf>
+</k_ele>
+<r_ele>
+<reb>きのこがり</reb>
+<re_restr>キノコ狩り</re_restr>
+<re_restr>きのこ狩り</re_restr>
+<re_restr>茸狩り</re_restr>
+</r_ele>
+<r_ele>
+<reb>たけがり</reb>
+<re_restr>茸狩り</re_restr>
+<re_restr>茸狩</re_restr>
+</r_ele>
+<sense>
+<pos>&n;</pos>
+<gloss>mushrooming</gloss>
+<gloss>mushroom picking</gloss>
+<gloss>mushroom gathering</gloss>
+</sense>
+</entry>

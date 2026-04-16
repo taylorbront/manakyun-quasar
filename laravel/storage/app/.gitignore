@@ -1,0 +1,6 @@
+jmdict/logs/*
+jmdict/temp/*
+!public/
+!.gitignore
+private/
+seeders/bigdata/

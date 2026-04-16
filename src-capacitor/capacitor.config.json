@@ -1,0 +1,16 @@
+{
+  "appId": "org.capacitor.quasar.app",
+  "appName": "Manakyun",
+  "bundledWebRuntime": false,
+  "npmClient": "npm",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https"
+  }
+}

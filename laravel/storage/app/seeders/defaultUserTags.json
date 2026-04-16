@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Phrase",
+        "desc": "A phrase consists of several words, usually nouns and verbs that can be used in a larger sentence or on its own."
+    },
+    {
+        "title": "Sentence",
+        "desc": "A complete grammatical sentence."
+    },
+    {
+        "title": "Idiom",
+        "desc": "A phrase whose meaning cannot be deduced or inferred from the meanings of the individual words."
+    },
+    {
+        "title": "JLPT-N1",
+        "desc": "Japanese Language Proficiency Test level N1"
+    },
+    {
+        "title": "JLPT-N2",
+        "desc": "Japanese Language Proficiency Test level N2"
+    },
+    {
+        "title": "JLPT-N3",
+        "desc": "Japanese Language Proficiency Test level N3"
+    },
+    {
+        "title": "JLPT-N4",
+        "desc": "Japanese Language Proficiency Test level N4"
+    },
+    {
+        "title": "JLPT-N5",
+        "desc": "Japanese Language Proficiency Test level N5"
+    },
+    {
+        "title": "Kimarimonku",
+        "desc": "決まり文句。Set phrase, conventionalized phrase."
+    },
+    {
+        "title": "Aisatsu",
+        "desc": "挨拶。Phrase said when greetings or parting with someone."
+    }
+]

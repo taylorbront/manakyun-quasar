@@ -1,0 +1,184 @@
+<entry>
+    <ent_seq>1000130</ent_seq>
+    <k_ele>
+        <keb>Ｎ響</keb>
+    </k_ele>
+    <r_ele>
+        <reb>エヌきょう</reb>
+    </r_ele>
+    <sense>
+        <pos>&n;</pos>
+        <misc>&abbr;</misc>
+        <gloss>NHK Symphony Orchestra</gloss>
+    </sense>
+</entry>
+
+<entry>
+    <ent_seq>1000580</ent_seq>
+    <k_ele>
+        <keb>彼</keb>
+        <ke_inf>&rK;</ke_inf>
+    </k_ele>
+    <k_ele>
+        <keb>彼れ</keb>
+        <ke_inf>&rK;</ke_inf>
+    </k_ele>
+    <r_ele>
+        <reb>あれ</reb>
+        <re_pri>ichi1</re_pri>
+    </r_ele>
+    <r_ele>
+        <reb>あ</reb>
+        <re_restr>彼</re_restr>
+        <re_inf>&ok;</re_inf>
+    </r_ele>
+    <r_ele>
+        <reb>アレ</reb>
+        <re_nokanji/>
+    </r_ele>
+    <sense>
+        <pos>&pn;</pos>
+        <xref>これ・1</xref>
+        <xref>それ・1</xref>
+        <xref>どれ・1</xref>
+        <misc>&uk;</misc>
+        <s_inf>indicating something distant from both speaker and listener (in space, time or psychologically), or something understood without naming it directly</s_inf>
+        <gloss>that</gloss>
+        <gloss>that thing</gloss>
+    </sense>
+    <sense>
+        <pos>&pn;</pos>
+        <misc>&uk;</misc>
+        <s_inf>used to refer to one's equals or inferiors</s_inf>
+        <gloss>that person</gloss>
+    </sense>
+    <sense>
+        <pos>&pn;</pos>
+        <misc>&uk;</misc>
+        <gloss>then</gloss>
+        <gloss>that time</gloss>
+    </sense>
+    <sense>
+        <pos>&pn;</pos>
+        <misc>&uk;</misc>
+        <gloss>that place (over there)</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <misc>&col;</misc>
+        <misc>&euph;</misc>
+        <s_inf>esp. アレ</s_inf>
+        <gloss>down there (i.e. one's genitals)</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <misc>&col;</misc>
+        <misc>&euph;</misc>
+        <s_inf>esp. アレ</s_inf>
+        <gloss>period</gloss>
+        <gloss>menses</gloss>
+    </sense>
+</entry>
+
+<entry>
+    <ent_seq>1000090</ent_seq>
+    <k_ele>
+        <keb>○</keb>
+    </k_ele>
+    <k_ele>
+        <keb>〇</keb>
+    </k_ele>
+    <r_ele>
+        <reb>まる</reb>
+    </r_ele>
+    <sense>
+        <pos>&n;</pos>
+        <xref>丸・まる・1</xref>
+        <s_inf>sometimes used for zero</s_inf>
+        <gloss>circle</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <xref>二重丸</xref>
+        <s_inf>when marking a test, homework, etc.</s_inf>
+        <gloss>"correct"</gloss>
+        <gloss>"good"</gloss>
+    </sense>
+    <sense>
+        <pos>&unc;</pos>
+        <xref>〇〇・1</xref>
+        <s_inf>placeholder used to censor individual characters or indicate a space to be filled in</s_inf>
+        <gloss>*</gloss>
+        <gloss>_</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <xref>句点</xref>
+        <gloss>period</gloss>
+        <gloss>full stop</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <xref>半濁点</xref>
+        <gloss>handakuten (diacritic)</gloss>
+    </sense>
+</entry>
+
+<entry>
+    <ent_seq>1216250</ent_seq>
+    <k_ele>
+        <keb>丸</keb>
+        <ke_pri>ichi1</ke_pri>
+    </k_ele>
+    <k_ele>
+        <keb>円</keb>
+    </k_ele>
+    <r_ele>
+        <reb>まる</reb>
+        <re_pri>ichi1</re_pri>
+    </r_ele>
+    <r_ele>
+        <reb>マル</reb>
+        <re_nokanji/>
+    </r_ele>
+    <sense>
+        <pos>&n;</pos>
+        <xref>○・まる・1</xref>
+        <gloss>circle</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <pos>&n-pref;</pos>
+        <gloss>entirety</gloss>
+        <gloss>whole</gloss>
+        <gloss>full</gloss>
+        <gloss>complete</gloss>
+    </sense>
+        <sense>
+        <pos>&n;</pos>
+        <misc>&sl;</misc>
+        <gloss>money</gloss>
+        <gloss>dough</gloss>
+        <gloss>moola</gloss>
+    </sense>
+    <sense>
+        <pos>&n;</pos>
+        <s_inf>esp. 丸</s_inf>
+        <gloss>enclosure inside a castle's walls</gloss>
+        </sense>
+    <sense>
+        <pos>&n;</pos>
+        <xref>スッポン・1</xref>
+        <dial>&ksb;</dial>
+        <gloss>soft-shelled turtle</gloss>
+    </sense>
+    <sense>
+        <pos>&suf;</pos>
+        <xref>麻呂・3</xref>
+        <s_inf>esp. 丸</s_inf>
+        <gloss>suffix for ship names</gloss>
+        <gloss>suffix for names of people (esp. infants)</gloss>
+        <gloss>suffix for names of swords, armour, musical instruments, etc.</gloss>
+        <gloss>suffix for names of dogs, horses, etc.</gloss>
+    </sense>
+</entry>

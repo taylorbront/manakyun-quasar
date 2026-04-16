@@ -1,0 +1,143 @@
+// Quasar SCSS (& Sass) Variables
+// --------------------------------------------------
+// To customize the look and feel of this app, you can override
+// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+
+// Check documentation for full list of Quasar variables
+
+// Your own variables (that are declared here) and Quasar's own
+// ones will be available out of the box in your .vue/.scss/.sass files
+
+// It's highly recommended to change the default colors
+// to match your app's branding.
+// Tip: Use the "Theme Builder" on Quasar's documentation website.
+
+$primary   : rgb(55, 88, 187);
+/* $primary   : #1976d2; */
+$secondary : #26A69A;
+$accent    : #9C27B0;
+
+$dark      : #1D1D1D;
+$dark-page : #121212;
+
+$positive  : #21BA45;
+$negative  : #C10015;
+$info      : #31CCEC;
+$warning   : #F2C037;
+
+@mixin pop_up_styles($map) {
+  .small-down {
+    animation: small-down 300ms;
+    width: calc((100%) * #{map-get($map, 'popupWidth')});
+    max-width: map-get($map, 'maxWidth');
+  }
+  .new-vocab-card-width {
+    width: calc((100%) * #{map-get($map, 'popupWidth')});
+    max-width: map-get($map, 'maxWidth');
+  }
+  .big-up {
+    animation: big-up 150ms;
+    width: 100%;
+  }
+  .full-size {
+    width: 100%;
+  }
+  .bounce-enter-active {
+    animation: bounce-in 0.35s;
+  }
+  .bounce-leave-active {
+    animation: bounce-out 0.15s;
+  }
+  .disappear-leave-active {
+    display: none;
+  }
+  .zoom-enter-active {
+    animation: zoom-in 0.2s;
+  }
+
+  @keyframes big-up {
+    0% {
+      transform: scale(calc(.05 + #{map-get($map, 'popupWidth')}));
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes small-down {
+    0% {
+      transform: scale(calc(1 / #{map-get($map, 'popupWidth')}));
+    }
+    50% {
+      transform: scale(0.9)
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes bounce-in {
+    0% {
+      transform: scale(map-get($map, 'popupWidth'));
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes bounce-out {
+    0% {
+      transform: scale(1.0);
+    }
+    100% {
+      transform: scale(0.5);
+    }
+  }
+
+  @keyframes zoom-in {
+    0% {
+      transform: scale(0.7);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+}
+
+@mixin dialog_styles($map) {
+  .mk-help-dialog {
+    width: map-get($map, 'dialogeWidth');
+  }
+}
+
+@media (max-width: 500px) {
+  @include pop_up_styles((
+    popupWidth: 0.94
+  ));
+  @include dialog_styles((
+    dialogeWidth: 300px
+  ));
+}
+
+@media (min-width: 501px) and (max-width: 1200px)  {
+  @include pop_up_styles((
+    popupWidth: 0.9,
+    maxWidth: 700px
+  ));
+  @include dialog_styles((
+    dialogeWidth: 400px
+  ));
+}
+
+@media (min-width: 1201px) {
+  @include pop_up_styles((
+    popupWidth: 0.8,
+    maxWidth: 900px
+  ));
+  @include dialog_styles((
+    dialogeWidth: 400px
+  ));
+}

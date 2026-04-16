@@ -1,0 +1,107 @@
+toggle triggers activateService() and deactivateService()
+
+service toogle is disabled while deleting data
+
+activateService(serviceName): void
+	enable service
+  setServiceStatus(serviceName, 'Pending')
+	add service to downloadQueue[]
+	refresh table enable values based on service enable values
+	processQueue()
+
+deactivateService(): void
+	disable service
+	add service to delete queue
+  setServiceStatus(serviceName, 'Pending') // UI status will say 'deleting' if status is 'pending' and service is disabled
+	remove service from downloadQueue[]
+	refresh table enable values based on service enable values
+	if processing=true, pauseDownloads=true
+
+processQueue(): void
+	if processing, return
+	processing = true
+	processDeleteQueue()
+	then processDownloadQueue()
+	when finished
+    if pauseDownloads
+      pauseDownloads=false
+      repeat
+
+processDeleteQueue()
+	foreach service:
+		setServiceStatus('deleting')
+		processTableDeletions('serviceName')
+			when finished
+				setServiceStatus('none')
+				remove service from Queue
+	finished
+
+processTableDeletions()
+	for table in serviceName:
+		if table is disabled
+			setTableStatus('deleting')
+			delete table
+				when finished
+					setTableStatus('none')
+	resolve(true)
+
+processDownloadQueue(): Promise<'paused'|'finished'>
+	foreach service/lesson:
+    if service
+      processServiceDownloads('serviceName')
+        if processServiceDownloads resolves with 'paused'
+          resolve('paused')
+        if processServiceDownloads resolves with 'error'
+          remove service from queue
+          continue
+      when finished
+        remove service from queue
+    if lesson
+      processLessonDownloads(lesson_id)
+        if processLessonDownloads resolves with 'paused'
+          resolve('paused')
+        if processLessonDownloads resolves with 'error'
+          remove lesson from queue
+          continue
+      when finished
+        remove lesson from queue
+	when finished
+		resolve('finished')
+
+processServiceDownloads(serviceName): Promise<OfflineDataStatus>
+	setServiceStatus(serviceName, 'downloading')
+	for table in serviceName:
+		if table is downloaded
+			continue
+		if table is not downloaded
+			downloadTable('tableName')
+				if downloadTable resolves with 'paused'
+					setServiceStatus(serviceName, 'paused')
+					resolve('paused')
+				if downloadTable resolves with 'error'
+					setServiceStatus(serviceName, 'error')
+					resolve('error')
+	when finished
+	setServiceStatus(serviceName, 'downloaded')
+	resolve('downloaded')
+
+processLessonDownloads(lesson_id): Promise<OfflineDataStatus>
+  download lesson data
+
+downloadTable(tableName): Promise<OfflineDataStatus>
+	setTableStatus(tableName'downloading')
+	loop download requests
+    download data
+      if error occurs
+          setTableStatus(tableName, 'error')
+          resolve('error')
+      insert data
+        if error occurs
+          setTableStatus(tableName, 'error')
+          resolve('error')
+        if pauseDownloads=true
+          resolve('paused')
+        updateTableProgress()
+	when finished
+		setTableStatus(tableName, 'downloaded')
+		resolve('downlaoded')

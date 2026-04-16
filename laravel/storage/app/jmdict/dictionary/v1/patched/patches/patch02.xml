@@ -1,0 +1,69 @@
+<entry>
+<ent_seq>1595860</ent_seq>
+<k_ele>
+<keb>擦り付ける</keb>
+</k_ele>
+<k_ele>
+<keb>こすり付ける</keb>
+</k_ele>
+<k_ele>
+<keb>擦りつける</keb>
+</k_ele>
+<k_ele>
+<keb>摺り付ける</keb>
+<ke_inf>&rK;</ke_inf>
+</k_ele>
+<k_ele>
+<keb>摩り付ける</keb>
+<ke_inf>&rK;</ke_inf>
+</k_ele>
+<k_ele>
+<keb>すり付ける</keb>
+<ke_inf>&sK;</ke_inf>
+</k_ele>
+<k_ele>
+<keb>摺りつける</keb>
+<ke_inf>&sK;</ke_inf>
+</k_ele>
+<k_ele>
+<keb>摺付ける</keb>
+<ke_inf>&sK;</ke_inf>
+</k_ele>
+<r_ele>
+<reb>こすりつける</reb>
+<re_restr>擦り付ける</re_restr>
+<re_restr>こすり付ける</re_restr>
+<re_restr>擦りつける</re_restr>
+</r_ele>
+<r_ele>
+<reb>すりつける</reb>
+<re_restr>擦り付ける</re_restr>
+<re_restr>擦りつける</re_restr>
+<re_restr>摺り付ける</re_restr>
+<re_restr>摩り付ける</re_restr>
+<re_restr>すり付ける</re_restr>
+<re_restr>摺りつける</re_restr>
+<re_restr>摺付ける</re_restr>
+</r_ele>
+<sense>
+<pos>&v1;</pos>
+<pos>&vt;</pos>
+<gloss>to press against</gloss>
+<gloss>to push against</gloss>
+<gloss>to nuzzle against (e.g. dog nosing a person)</gloss>
+</sense>
+<sense>
+<pos>&v1;</pos>
+<pos>&vt;</pos>
+<gloss>to rub (something) onto</gloss>
+<gloss>to wipe onto</gloss>
+<gloss>to smear with</gloss>
+<gloss>to brush on</gloss>
+</sense>
+<sense>
+<pos>&v1;</pos>
+<pos>&vt;</pos>
+<misc>&dated;</misc>
+<gloss>to strike (a match)</gloss>
+</sense>
+</entry>

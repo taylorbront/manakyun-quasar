@@ -1,0 +1,28 @@
+To update the dictionary on production:
+
+installing raw dictionary on local
+1) create a new "v#" folder where # is the new version number
+2) create subfolders "original" and "patched"
+3) downlaod "JMdict_e.gz" put it inside "original"
+4) extract "JMdict_e.gz" to get "JMdict_e"
+5) install dictionary with "manakyun:installDictionary --test"
+6) run the command "manakyun:findCorruptDictionaryEntries"
+7) in the log file, corrupt entries are listed.
+    reasons for corrupt entries:
+    - kanjis with no readings (can happen when all readings have been restricted to other kanjis)
+8) create subfolder "patches"
+9) for each entry, create an xml file in "patches" and manaully create the correct entry
+10) manaully replace corrupt entries with correct entries in "JMdict_e" (.xml files are just for record keeping)
+11) copy "JMdict_e" to "patched" and compress to "JMdict_e.gz"
+12) reinstall dictionary again with "manakyun:installDictionary --test"
+13) delete "JMdict_e"
+14) seed mkdict data
+15) export all mk tables
+16) push to source control
+
+do this on staging first, then production:
+18) create a new database mkdict_vN
+19) import mkdict data into mkdict_vN
+20) add database connection 'mkdict_vN' to database config file
+20) set DB_CONNECTION_MKDICT_VERSION=N in .env file
+21) clear cache

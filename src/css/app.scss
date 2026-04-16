@@ -1,0 +1,605 @@
+// app global css in SCSS form
+// $
+
+//@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap');
+:root {
+  --baseJpFontSize: 1.2rem;
+  --baseJpLineSpacing: 1.8;
+  --jpFontSizeMultiplier: 1;
+  --baseRubyFontSize: 0.8rem;
+  --rubyFontSizeMultiplier: 1;
+  --jpLineSpacingMultiplier: 1;
+  --rubyFontColor: #000000;
+  --jpFontFamily: initial;
+  --dialogPadding: 24px;
+
+  --uiFontSizeMultiplier: 1;
+  --globalFontMultiplier: 0.94;
+
+  --defaultTextColorDark: #fff;
+  --defaultTextColorLight: rgba(0, 0, 0, 0.87);
+  --defaultTextColor: var(--defaultTextColorLight);
+
+  --pageBGColorLight: rgb(249, 249, 249);
+  --pageBGColorDark: rgb(22, 22, 22);
+  --pageBGColor: var(--pageBGColorLight);
+
+  --boxedSectionBGLight: rgb(245, 245, 245);
+  --boxedSectionBGDark: linear-gradient(180deg, rgba(25,25,25,1) 0%, rgba(30,30,30,1) 100%);
+  --boxedSectionBG: var(--boxedSectionBGLight);
+  --boxedSectionOutlineDark: 1px solid #404040;
+  --boxedSectionOutlineLight: 1px solid rgb(214, 214, 214);
+  --boxedSectionOutline: var(--boxedSectionOutlineLight);
+
+  --inputBGColorDark: rgb(36, 36, 36);
+  --inputBGColorLight: rgb(255, 255, 255);
+
+  --borderColorDark: rgba(255, 255, 255, 0.28);
+  --borderColorLight: rgba(0, 0, 0, 0.12);
+  --borderColor: var(--borderColorLight);
+}
+
+.body--light {
+  .q-field__control {
+    background: var(--inputBGColorLight) !important;
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        transition: background-color 5000s ease-in-out 0s;
+        -webkit-box-shadow: 0 0 0px 1000px var(--inputBGColorLight) inset;
+    }
+  }
+  .bg-tip {
+    background: #e3e3e3 !important
+  }
+  .bg-mock-field-light {
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, 0.25);
+    &:hover {
+      border-color: rgba(0, 0, 0, 0.568);
+    }
+  }
+  .text-clickable-widget-color {
+    color: #{$blue-9} !important
+  }
+  .bg-clickable-widget-color {
+    background-color: #{$blue-9} !important
+  }
+  .nav-drawer-item-active {
+    color: rgb(0 41 162);
+    background-color: rgb(55 88 187 / 17%);
+  }
+  .bg-vocab-card {
+    background-color: rgb(127 127 164 / 7%);
+  }
+}
+
+.body--dark {
+  .q-field__control {
+    background: var(--inputBGColorDark) !important;
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        caret-color: white;
+        -webkit-text-fill-color: white;
+        transition: background-color 5000s ease-in-out 0s !important;
+        -webkit-box-shadow: 0 0 0px 1000px var(--inputBGColorDark) inset !important;
+    }
+  }
+  .bg-tip {
+    background: #2f2f2f !important
+  }
+  .bg-mock-field-dark {
+    background-color: rgb(36, 36, 36);
+    border-color: rgba(255, 255, 255, 0.55);
+    &:hover {
+      border-color: rgba(255, 255, 255, 0.849);
+    }
+  }
+  .text-clickable-widget-color {
+    color: #{$blue} !important
+  }
+  .bg-clickable-widget-color {
+    background-color: #{$blue} !important
+  }
+  .nav-drawer-item-active {
+    color: rgb(113 148 251);
+    background-color: rgb(55 88 187 / 41%);
+  }
+  .bg-vocab-card {
+    background-color: rgb(32 32 35);
+  }
+}
+
+.boxed-section {
+  background: var(--boxedSectionBG);
+  outline: var(--boxedSectionOutline);
+}
+
+.page-bg-dark {
+  background-color: var(--pageBGColorDark);
+}
+
+.page-bg-light {
+  background-color: var(--pageBGColorLight);
+}
+
+
+.btn-filled {
+  /* letter-spacing: 0.04rem; */
+  color: white;
+  background: rgb(36 72 179);
+  &.negative {
+    background: #d12f19;
+  }
+
+  &:not([disabled]) {
+    &:not(.negative) {
+      &:not(.q-btn--actionable.q-focusable), &.q-btn--actionable.q-focusable:hover { // hover and loading states
+        /* background: rgb(0, 65, 204); */
+        background: rgb(0, 82, 204);
+      }
+    }
+    &.negative {
+      &:not(.q-btn--actionable.q-focusable), &.q-btn--actionable.q-focusable:hover { // hover and loading states
+        /* background: linear-gradient(90deg, rgb(223, 60, 60) 0%, rgb(195, 7, 85) 100%); */
+        /* background: rgb(214, 68, 0); */
+        background: #e64023;
+      }
+    }
+  }
+}
+
+.body--light {
+  .btn-filled:not([disabled]) {
+    &.q-btn--actionable.q-focusable:hover {
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 3px 3px -2px rgba(0, 0, 0, 0.12);
+    }
+  }
+}
+
+.body--dark {
+  .btn-filled:not([disabled]) {
+    &.q-btn--actionable.q-focusable:hover {
+      /* box-shadow: 0 1px 5px rgba(255, 255, 255, 0.2), 0 2px 2px rgba(255, 255, 255, 0.14), 0 3px 1px -2px rgba(255, 255, 255, 0.12); */
+    }
+  }
+}
+
+.body--light {
+  .q-separator {
+    background: rgb(0 0 0 / 37%);
+  }
+}
+
+
+@font-face {
+  font-family: 'NotoSansJP-Regular';
+  src: url(./fonts/NotoSansJP-Regular.ttf);
+}
+
+@font-face {
+  font-family: 'NotoSerifJP-Regular';
+  src: url(./fonts/NotoSerifJP-Regular.ttf);
+}
+
+@font-face {
+  font-family: 'ZenKurenaido-Regular';
+  src: url(./fonts/ZenKurenaido-Regular.ttf);
+}
+
+.ruby-under ruby {
+  ruby-position: under;
+}
+
+.ruby-over ruby {
+  ruby-position: over;
+}
+
+.no-ruby rt {
+  display: none;
+}
+
+.ruby-text ruby rt {
+  color: var(--rubyFontColor);
+}
+.ruby-fsize-06 ruby rt {
+  font-size: calc(0.6rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-07 ruby rt {
+  font-size: calc(0.7rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-08 ruby rt{
+  font-size: calc(0.8rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-09 ruby rt {
+  font-size: calc(0.9rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-1 ruby rt {
+  font-size: calc(1rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-11 ruby rt {
+  font-size: calc(1.1rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-12 ruby rt {
+  font-size: calc(1.2rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-13 ruby rt {
+  font-size: calc(1.3rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-14 ruby rt {
+  font-size: calc(1.4rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-15 ruby rt {
+  font-size: calc(1.5rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-16 ruby rt {
+  font-size: calc(1.6rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-17 ruby rt {
+  font-size: calc(1.7rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-18 ruby rt {
+  font-size: calc(1.8rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-19 ruby rt {
+  font-size: calc(1.9rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ruby-fsize-20 ruby rt {
+  font-size: calc(2.0rem * var(--rubyFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+
+.jp-text {
+  line-height: calc(var(--baseJpLineSpacing) * var(--jpLineSpacingMultiplier));
+  font-family: var(--jpFontFamily), $typography-font-family;
+
+}
+
+.jp-text-linesize-smaller {
+  line-height: calc(var(--baseJpLineSpacing) * var(--jpLineSpacingMultiplier) * 0.8) !important;
+}
+
+.jp-fsize-06 {
+  font-size: calc(0.6rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-07 {
+  font-size: calc(0.7rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-08 {
+  font-size: calc(0.8rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-09 {
+  font-size: calc(0.9rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-1 {
+  font-size: calc(1rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-11 {
+  font-size: calc(1.1rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-12 {
+  font-size: calc(1.2rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-13 {
+  font-size: calc(1.3rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-14 {
+  font-size: calc(1.4rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-15 {
+  font-size: calc(1.5rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-16 {
+  font-size: calc(1.6rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-17 {
+  font-size: calc(1.7rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-18 {
+  font-size: calc(1.8rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-19 {
+  font-size: calc(1.9rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-20 {
+  font-size: calc(2.0rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-21 {
+  font-size: calc(2.1rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.jp-fsize-22 {
+  font-size: calc(2.2rem * var(--jpFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+
+.ui-fsize-07 {
+  font-size: calc(0.7rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-08 {
+  font-size: calc(0.8rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-09 {
+  font-size: calc(0.9rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-1 {
+  font-size: calc(1rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-11 {
+  font-size: calc(1.1rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-12 {
+  font-size: calc(1.2rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-13 {
+  font-size: calc(1.3rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-14 {
+  font-size: calc(1.4rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-15 {
+  font-size: calc(1.5rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-16 {
+  font-size: calc(1.6rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-17 {
+  font-size: calc(1.7rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-18 {
+  font-size: calc(1.8rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+.ui-fsize-19 {
+  font-size: calc(1.9rem * var(--uiFontSizeMultiplier) * var(--globalFontMultiplier));
+}
+
+.flex-grow {
+  flex-grow: 1;
+}
+
+.flex-shrink {
+  flex-shrink: 1;
+}
+
+.sentence_index {
+  /*color: #2196F3 ;*/
+  color: red;
+}
+
+.break-word {
+  word-break: break-word;
+}
+
+.google-ads-skyscraper {
+  background-color: #3639f449;
+  outline: 1px solid gray;
+  // background-image: url('../../public/images/google-ads-logo.png');
+  width: 160px; height: 600px;
+  p {
+    color: gray;
+    font-size: 1.3rem;
+  }
+}
+
+.google-ads-skyscraper-thick {
+  background-color: #3639f449;
+  outline: 1px solid gray;
+  // background-image: url('../../public/images/google-ads-logo.png');
+  width: 300px; height: 600px;
+  p {
+    color: gray;
+    font-size: 1.3rem;
+  }
+}
+
+.q-selection {
+  max-width: 300px;
+}
+
+.hide-overflow {
+  overflow-y: hidden !important;
+}
+.height-pagesize {
+  height: calc(100vh - $toolbar-min-height);
+}
+/* .page-width-with-drawer {
+  width: calc((100vw - 240px));
+  max-width: calc((100vw - 240px));
+  overflow: hidden;
+}
+.page-width-without-drawer {
+  width: calc(100vw - (100vw - 100%));
+  max-width: calc(100vw - (100vw - 100%));
+  overflow: hidden;
+} */
+
+.overlay-bg {
+  background: rgb(0, 0, 0, 0.4);
+}
+
+.q-chip {
+  height: fit-content !important;
+  flex-wrap: wrap !important;
+}
+
+.q-chip__content {
+  white-space: normal !important;
+  flex-wrap: wrap !important;
+  word-break: break-all;
+}
+
+.fit-text {
+  white-space: normal !important;
+  flex-wrap: wrap !important;
+  word-break: break-all;
+}
+
+/* Separator classes */
+.sep-icon-light {
+  color: rgba(0, 0, 0, 0.12);
+}
+.sep-icon-dark {
+  color: rgba(255, 255, 255, 0.28);
+}
+
+.dialog-no-backdrop .q-dialog__backdrop {
+  background: rgba(0, 0, 0, 0);
+}
+
+.q-dialog__inner--minimized {
+  padding-top: var(--dialogPadding);
+  padding-bottom: var(--dialogPadding);
+}
+
+.q-dialog__inner--minimized > div {
+  max-width: none;
+}
+
+.q-panel.scroll {
+  overflow-y: hidden !important;
+}
+
+.q-field__messages {
+  color: rgb(255, 33, 33) !important;
+  font-size: 1rem;
+}
+
+.q-carousel {
+  background: transparent;
+}
+
+.field-input-label {
+  font-size: 1rem;
+}
+
+
+body.platform-android:not(.native-mobile) .q-dialog__inner--minimized > div {
+  max-height: none;
+}
+
+.max-dialog-height {
+  max-height: calc(100vh - 2 * var(--dialogPadding));
+  > div {
+    max-height: calc(100vh - 2 * var(--dialogPadding) - 2px);
+  }
+}
+
+.dialog-desktop-width {
+  max-width: 800px;
+  width: 460px;
+}
+
+.dialog-desktop-width-smaller {
+  max-width: 500px;
+  width: 360px;
+}
+
+.mk-field-chips .q-field__control, .mk-field-chips .q-field__native {
+  min-height: 51px !important;
+}
+
+/* .no-field-padding .q-field__control {
+  padding: 0;
+}
+
+.dense-field-defaults .q-field__control {
+  padding: 4px;
+  height: 40px;
+} */
+
+.grid-unit-cell {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.height-240 {
+  height: 239px;
+}
+
+.v-collapse {
+  transition: height var(--vc-auto-duration) cubic-bezier(0.37, 0, 0.63, 1);
+}
+
+.expansion-header-no-padding .q-item {
+  padding: 0;
+}
+
+.text-color-reset {
+  color: var(--defaultTextColor);
+}
+
+.no-break-text {
+  white-space: nowrap;
+}
+
+/* @keyframes rotate180 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(180deg);
+  }
+}
+
+.rotate180-in {
+  animation: rotate180 2s ease-out forwards;
+  animation-direction: normal;
+}
+
+.rotate180-out {
+  animation: rotate180 2s ease-in forwards;
+  animation-direction: reverse;
+} */
+
+.mk-dialog-truncated {
+  overflow-y: hidden;
+}
+
+.mk-bordered {
+  border: 1px solid var(--borderColor);
+}
+
+.mk-bordered-top {
+  border-top: 1px solid var(--borderColor);
+}
+
+.mk-bordered-bottom {
+  border-bottom: 1px solid var(--borderColor);
+}
+
+.mk-bordered-left {
+  border-left: 1px solid var(--borderColor);
+}
+
+.mk-bordered-right {
+  border-right: 1px solid var(--borderColor);
+}
+
+.max-width-400 {
+  max-width: 400px;
+}
+.max-width-500 {
+  max-width: 500px;
+}
+.max-width-1100 {
+  max-width: 1100px;
+}
+
+.text-chip-list {
+  color: #4a418f !important;
+}
+.bg-chip-list {
+  background: #4a418f !important;
+}
+.text-chip-tag {
+  color: #4a418f !important;
+}
+.bg-chip-tag {
+  background: #4a418f !important;
+}
+.text-chip-postag {
+  color: #4a418f !important;
+}
+.bg-chip-postag {
+  background: #4a418f !important;
+}

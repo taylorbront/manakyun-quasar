@@ -1,0 +1,152 @@
+[
+    {
+        "head": "{降伏:こうふく}",
+        "translations": [
+            "surrender", "capitulation", "submission"
+        ],
+        "liebiaos": [
+            "ゲームの翻訳 > サイコブレイク２ > ファイル > ユニオンの異常についての研究"
+        ],
+        "postags": [
+            "noun", "~する verb", "intransitive verb"
+        ],
+        "tags" : [
+            "JLPT-N1", "Common"
+        ],
+        "audio": "降伏.mp3",
+        "hint": "When an enemy has overwhelming power, you might do this...",
+        "note": "Used to describe the action of a person or organization etc."
+    },
+    {
+        "head": "どこまでも{追:お}う",
+        "translations": [
+            "inescapable", "persue (someone) to the extreme"
+        ],
+        "examples": [
+            {"head": "どこまで{逃:に}げても{追:お}い{詰:つ}められる", "translation": "no matter how far you run, you will be persued"}
+        ],
+        "liebiaos": [
+            "ゲームの翻訳 > サイコブレイク２ > ファイル > ユニオンの異常についての研究"
+        ],
+        "tags": [
+            "phrase"
+        ],
+        "audio": "追う.mp3"
+    },
+    {
+        "head": "{感染:かんせん}がみられる{市民:しみん}",
+        "translations": [
+            "citizens carrying the infection", "infected citizens"
+        ],
+        "liebiaos": [
+            "ゲームの翻訳 > サイコブレイク２ > ファイル > ユニオンの異常についての研究"
+        ],
+        "tags": [
+            "phrase"
+        ],
+        "note": "みられる = 見られる"
+    },
+    {
+        "head": "{直前:ちょくぜん}",
+        "translations": [
+            "just before", "just prior to"
+        ],
+        "liebiaos": [
+            "ゲームの翻訳 > サイコブレイク２ > ファイル > ユニオンの異常についての研究"
+        ],
+        "postags": [
+            "noun","adverb"
+        ],
+        "audio": "直前.mp3"
+    },
+    {
+        "head": "{言:い}う",
+        "variants": [
+            "{云:いう}", "{謂:いう}", "いう", "ゆう"
+        ],
+        "translations": [
+            "to say", "to utter", "to declare", "to name"
+        ],
+        "postags": [
+            "noun"
+        ]
+    },
+    {
+        "head": "{一助:いちじょ}",
+        "translations": [
+            "to be of some help", "to be of some assistance"
+        ],
+        "examples": [
+            {"head": "{本書:ほんしょ}が{核兵器:かくへいき}について{考:かんが}える{一助:いちじょ}になれば{幸:さいわ}いです。", "translation": "It would be great if this book helps people think about nuclear weapons."}
+        ],
+        "liebiaos": [
+            "本の翻訳 > 核兵器入門 > 表紙とか"
+        ],
+        "postags": [
+            "noun"
+        ]
+    },
+    {
+        "head": "{楽:たの}しむ",
+        "variants": [
+            "{愉:たの}しむ", "{楽:たのし}む"
+        ],
+        "translations": [
+            "to enjoy", "to have fun", "to take pleasure"
+        ],
+        "examples": [
+            {"head": "セバスチャンが{何:なに}を{楽:たの}しんでいるのかというと、それは{街中:まちちゅう}の{探索:たんさく}である", "translation": "What Sebastian enjoys is searching around the city."}
+        ],
+        "postags": [
+            "~む Godan verb", "transitive verb"
+        ],
+        "hint": "Positive word",
+        "note": "See 楽しみにする"
+    },
+    {
+        "head": "ときにセバスチャンは{自分:じぶん}のルームなる{安全地帯:あんぜんちたい}にこもる",
+        "translations": [
+            "Sometimes Sebastion shuts himself into the safe zone of his room."
+        ],
+        "liebiaos": [
+            "サイコブレイク2 - レビュー"
+        ],
+        "tags": [
+            "sentence"
+        ]
+    },
+    {
+        "head": "{今日:きょう}",
+        "variants": [
+            "{今日:こんにち}", "{今日:こんじつ}"
+        ],
+        "translations": [
+            "today", "this day"
+        ],
+        "postags": [
+            "noun", "adverb"
+        ],
+        "note": "See 今日 (\"these days\")"
+    },
+    {
+        "head": "{今日:こんにち}",
+        "translations": [
+            "these days", "recently"
+        ],
+        "postags": [
+            "noun", "adverb"
+        ]
+    },
+    {
+        "head": "こそこそ",
+        "translations": [
+            "sneakily", "secretly", "stealthily"
+        ],
+        "postags": [
+            "adverb", "と adverb", "~する verb"
+        ],
+        "liebiaos": [
+            "Onomatopoeic"
+        ]
+    }
+]
